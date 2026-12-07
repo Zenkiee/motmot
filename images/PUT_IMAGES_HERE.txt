@@ -1,0 +1,1 @@
+Put your photo and flower image files in this folder. Then reference them in content.js, e.g. images/our-photo.jpg
