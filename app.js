@@ -362,7 +362,7 @@
     scene.appendChild(journeyControls);
     stage.replaceChildren(scene);
 
-    nextLabel.textContent = ["done na babe?", "alright, next", "one last thing, babyyy", "You can look back at it again"][currentIndex];
+    nextLabel.textContent = ["done na babe?", "alright, next", "one last thing!", "You can look back at it again"][currentIndex];
     nextButton.setAttribute("aria-label", nextLabel.textContent);
     progressLabel.textContent = String(currentIndex + 1).padStart(2, "0") + " / 04";
     progressFill.style.width = ((currentIndex + 1) / scenes.length * 100) + "%";

@@ -226,10 +226,10 @@ button {
 }
 
 .greeting-title-accent {
+  font-family: "Inter", sans-serif;
   display: block;
   margin-top: 8px;
   color: var(--pink-deep);
-  font: 400 clamp(38px, 5.3vw, 68px)/1.12 "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive;
   letter-spacing: -2px;
   text-decoration: underline wavy rgba(201, 110, 141, 0.72);
   text-decoration-thickness: 1px;
