@@ -1,136 +1,31 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f4e8d8">
-<title>a little place for geia</title>
-<style>
-:root{
-  --paper:#fffaf1;--ink:#352b2b;--muted:#786a66;--rose:#b65d70;
-  --rose-light:#f3dce0;--green:#657b61;--line:#dfcfc0;--shadow:rgba(73,48,42,.12)
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#e9dfd2;color:var(--ink);font:15px/1.65 Georgia,"Times New Roman",serif}
-a{color:inherit}
-.site{width:min(1020px,calc(100% - 28px));margin:28px auto;background:var(--paper);border:1px solid #d6c3b4;box-shadow:0 12px 40px var(--shadow)}
-.topline{height:9px;background:repeating-linear-gradient(90deg,#bd7180 0 18px,#f0d8d5 18px 36px,#829178 36px 54px,#f3e8d7 54px 72px)}
-header{padding:34px 7% 26px;text-align:center;border-bottom:1px dashed var(--line)}
-.kicker{font:11px/1.5 "Courier New",monospace;letter-spacing:2px;text-transform:uppercase;color:var(--green)}
-h1{font-size:clamp(40px,8vw,70px);font-weight:normal;line-height:1.04;color:var(--rose);margin:12px 0 8px}
-.intro{max-width:560px;margin:0 auto;color:var(--muted);font-size:16px}
-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 24px;padding:13px 16px;border-bottom:1px solid var(--line);font:12px "Courier New",monospace}
-nav a{text-decoration:none;color:var(--green)}
-nav a:hover{color:var(--rose);text-decoration:underline}
-main{padding:8px 7% 38px}
-section{padding:35px 0 28px;border-bottom:1px dashed var(--line);scroll-margin-top:20px}
-.section-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
-.num{font:12px "Courier New",monospace;color:var(--green)}
-h2{font-size:30px;font-weight:normal;color:var(--rose);margin:0}
-.lead{color:var(--muted);margin:0 0 20px}
-.letter-grid,.flower-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.letter{background:#fffdf8;border:1px solid var(--line);padding:18px;box-shadow:3px 4px 0 #eee2d6}
-.letter-top{display:flex;justify-content:space-between;gap:10px;font:11px "Courier New",monospace;color:var(--green);text-transform:uppercase}
-.letter h3,.flower h3{font-size:21px;font-weight:normal;color:var(--rose);margin:12px 0 6px}
-.letter p{margin:0 0 12px}
-.letter details summary{cursor:pointer;color:var(--green);font:12px "Courier New",monospace;text-decoration:underline}
-.letter-body{white-space:pre-wrap;margin-top:14px;padding-top:12px;border-top:1px dotted var(--line)}
-.flower{background:#f8f0e8;border:1px solid var(--line);padding:13px;text-align:center}
-.flower-art{height:155px;background:#f2e4df;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.flower-art img{width:100%;height:100%;object-fit:cover}
-.flower-emoji{font-size:74px;filter:saturate(.8)}
-.flower h3{margin:12px 0 2px}
-.flower p{font-size:14px;color:var(--muted);margin:0}
-.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.photo{margin:0;background:#fff;border:1px solid var(--line);padding:7px;box-shadow:2px 3px 0 #eee2d6}
-.photo img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#eee3d8}
-.photo figcaption{font-size:13px;text-align:center;padding:8px 3px 3px;color:var(--muted)}
-.empty-photo{aspect-ratio:4/3;background:linear-gradient(135deg,#f4e5dc,#e4e8dc);display:flex;align-items:center;justify-content:center;text-align:center;padding:15px;color:#81756d;font:12px "Courier New",monospace}
-.end-note{max-width:650px;margin:0 auto;text-align:center;padding:28px 16px 8px}
-.end-note .tiny-flower{font-size:27px;color:var(--rose)}
-.end-note p{font-size:17px}
-footer{text-align:center;background:#f4eadf;padding:18px;font:11px "Courier New",monospace;color:var(--muted)}
-@media(max-width:650px){.site{margin:10px auto;width:calc(100% - 16px)}header{padding:28px 6% 22px}main{padding:0 6% 28px}.letter-grid,.flower-grid{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}h2{font-size:26px}}
-@media(max-width:390px){.gallery{grid-template-columns:1fr}nav{gap:8px 14px}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f7fc">
+  <meta name="description" content="A little interactive monthsary surprise for Geia, made with a letter, flowers, and so so much love.">
+  <title>Happy 8th Motmot, Geia!</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="app.js" defer></script>
 </head>
 <body>
-<div class="site">
-  <div class="topline"></div>
-  <header>
-    <div class="kicker">a small corner of the internet · made for one person</div>
-    <h1>for geia ♡</h1>
-    <p class="intro">A place to keep the things I want you to have: words, flowers, and little moments I don't want us to forget.</p>
-  </header>
-  <nav aria-label="Page sections">
-    <a href="#letters">letters</a><a href="#flowers">flowers</a><a href="#memories">photo album</a><a href="#last-page">one more thing</a>
-  </nav>
-  <main>
-    <section id="letters">
-      <div class="section-head"><span class="num">01 /</span><h2>Letters for you</h2></div>
-      <p class="lead">For the things I want to say properly, or the things that arrive in my head at completely random times.</p>
-      <div class="letter-grid" id="letters-list"></div>
-    </section>
-    <section id="flowers">
-      <div class="section-head"><span class="num">02 /</span><h2>A little flower corner</h2></div>
-      <p class="lead">Flowers for no particular reason. You can add a new one whenever you feel like it.</p>
-      <div class="flower-grid" id="flowers-list"></div>
-    </section>
-    <section id="memories">
-      <div class="section-head"><span class="num">03 /</span><h2>Things worth keeping</h2></div>
-      <p class="lead">Tiny snapshots from our time together. The ordinary ones count too.</p>
-      <div class="gallery" id="gallery-list"></div>
-    </section>
-    <section id="last-page">
-      <div class="end-note">
-        <div class="tiny-flower">✿</div>
-        <div class="kicker">before you go</div>
-        <h2>That's your little place.</h2>
-        <p>Come back whenever you want. I'll keep adding things to it.</p>
-        <p style="font-size:13px;color:var(--muted)">Happy monthsary, Geia. I wish I could hand you all of this in person.</p>
-      </div>
-    </section>
-  </main>
-  <footer>made with care, a little bit of html, and geia in mind ♡</footer>
-</div>
-<script src="content.js"></script>
-<script>
-const letterRoot=document.getElementById("letters-list");
-const flowerRoot=document.getElementById("flowers-list");
-const galleryRoot=document.getElementById("gallery-list");
-
-function safeText(value=""){return String(value).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-
-(WEBSITE_CONTENT.letters||[]).forEach((item,i)=>{
-  const article=document.createElement("article");
-  article.className="letter";
-  article.innerHTML=`<div class="letter-top"><span>${safeText(item.date||"a note for you")}</span><span>№ ${String(i+1).padStart(2,"0")}</span></div>
-    <h3>${safeText(item.title||"A letter")}</h3>
-    <p>${safeText(item.preview||"A little note I've been saving for you.")}</p>
-    <details><summary>open this letter</summary><div class="letter-body">${safeText(item.body||"Your letter goes here.")}</div></details>`;
-  letterRoot.appendChild(article);
-});
-
-(WEBSITE_CONTENT.flowers||[]).forEach(item=>{
-  const article=document.createElement("article");
-  article.className="flower";
-  const art=item.image
-    ? `<img src="${safeText(item.image)}" alt="${safeText(item.alt||item.name||"A flower for Geia")}">`
-    : `<div class="flower-emoji" aria-hidden="true">${safeText(item.symbol||"✿")}</div>`;
-  article.innerHTML=`<div class="flower-art">${art}</div><h3>${safeText(item.name||"A flower for you")}</h3><p>${safeText(item.note||"Just because.")}</p>`;
-  flowerRoot.appendChild(article);
-});
-
-(WEBSITE_CONTENT.photos||[]).forEach(item=>{
-  const figure=document.createElement("figure");
-  figure.className="photo";
-  const visual=item.image
-    ? `<img src="${safeText(item.image)}" alt="${safeText(item.alt||item.caption||"A memory")}" loading="lazy">`
-    : `<div class="empty-photo">put your photo here<br>♡</div>`;
-  figure.innerHTML=`${visual}<figcaption>${safeText(item.caption||"a moment to remember")}</figcaption>`;
-  galleryRoot.appendChild(figure);
-});
-</script>
+  <div class="experience">
+    <a class="skip-link" href="#scene-viewport">Skip to the surprise</a>
+    <main class="scene-stage" id="scene-viewport" aria-label="A little monthsary surprise for Geia" aria-live="polite">
+      <nav class="journey-controls" aria-label="Our little story">
+        <div class="journey-progress">
+          <div class="progress-track" id="progress-bar" role="progressbar" aria-label="Our little story progress" aria-valuemin="1" aria-valuemax="1" aria-valuenow="1">
+            <span id="progress-fill"></span>
+          </div>
+          <span class="progress-label" id="progress-label" role="status" aria-live="polite"></span>
+        </div>
+        <button class="journey-button next-button" id="next-scene" type="button" aria-label="Read my letter">
+          <span id="next-label" class="button-label">Read my letter</span>
+        </button>
+      </nav>
+    </main>
+  </div>
 </body>
 </html>
