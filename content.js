@@ -52,7 +52,7 @@ window.WEBSITE_CONTENT = {
   },
 
   ending: {
-    label: "-----------------",
+    label: "no matter what :3",
     title: "Still us, babyyy.",
     body: "I wanna make things with you, grow with you, and keep choosing us through every up and down. Forever, okay?",
     note: "Happy 8th motmot, Geia. I love you so so much."
